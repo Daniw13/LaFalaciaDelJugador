@@ -1,0 +1,149 @@
+/* Paleta: Rojo Casino (#800000), Oro (#ffd700), Verde Tapete (#076324) */
+body {
+    background-color: #1a1a1a;
+    background-image: radial-gradient(#2c3e50, #000);
+    color: white;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.casino-table {
+    background: #076324; /* Verde tapete */
+    border: 12px solid #5d4037; /* Marco de madera */
+    border-radius: 40px;
+    padding: 30px;
+    width: 90%;
+    max-width: 800px;
+    box-shadow: 0 0 50px rgba(0,0,0,0.8), inset 0 0 100px rgba(0,0,0,0.5);
+    position: relative;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #ffd700;
+    text-shadow: 2px 2px 4px #000, 0 0 10px #ffea00;
+    margin: 0;
+    letter-spacing: 4px;
+}
+
+.neon-line {
+    height: 3px;
+    background: #ffd700;
+    box-shadow: 0 0 10px #ffd700;
+    margin: 10px auto 25px;
+    width: 60%;
+}
+
+.dashboard {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 15px;
+    border-radius: 10px;
+    min-width: 120px;
+    border: 2px solid #ffd700;
+}
+
+.label { display: block; font-size: 0.8rem; color: #ccc; margin-bottom: 5px; }
+.value { display: block; font-size: 2rem; font-weight: bold; color: #fff; }
+.percentage { color: #ffd700; font-family: monospace; }
+
+/* Moneda */
+.coin-slot {
+    filter: drop-shadow(0 0 15px rgba(255, 215, 0, 0.4));
+}
+
+/* Botones tipo Fichas (Chips) */
+.chip-container { margin: 15px 0; }
+.chip {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 5px dashed white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    margin: 0 15px;
+}
+.chip-cara { background: #f1c40f; color: #000; }
+.chip-cruz { background: #3498db; color: #fff; }
+.chip.active { transform: scale(1.2); border-style: solid; box-shadow: 0 0 20px #fff; }
+
+/* Controles */
+.controls button {
+    padding: 12px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.btn-play { background: #e74c3c; color: white; box-shadow: 0 4px #c0392b; }
+.btn-multi { background: #9b59b6; color: white; box-shadow: 0 4px #8e44ad; }
+.btn-fast { background: #2c3e50; color: white; box-shadow: 0 4px #1a252f; }
+button:active { transform: translateY(4px); box-shadow: none; }
+button:disabled { background: #7f8c8d; box-shadow: none; opacity: 0.6; }
+
+.announcerText {
+    font-size: 1.2rem;
+    height: 30px;
+    margin-top: 15px;
+    color: #ffd700;
+    font-style: italic;
+}
+
+.history-label { margin-top: 20px; font-size: 0.7rem; color: #aaa; }
+.history {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: center;
+    margin-top: 10px;
+    padding: 10px;
+    background: rgba(0,0,0,0.3);
+    border-radius: 5px;
+    height: 60px;
+    overflow-y: hidden;
+}
+
+.dot {
+    width: 20px; height: 20px; border-radius: 50%;
+    font-size: 11px; display: flex; align-items: center; justify-content: center;
+    color: white; border: 1px solid rgba(255,255,255,0.3);
+}
+
+.player-stats {
+    background: rgba(255, 255, 255, 0.1);
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 5px;
+    max-width: 400px;
+    border: 1px solid #ffd700;
+}
+
+.player-card {
+    font-size: 1.1rem;
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.player-card strong {
+    color: #2ecc71;
+}
+
+.prob-info {
+    font-size: 0.8rem;
+    color: #aaa;
+    text-transform: uppercase;
+}
