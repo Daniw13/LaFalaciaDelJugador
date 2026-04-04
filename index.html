@@ -55,11 +55,40 @@
             <button class="btn-fast" id="btn100" onclick="bulkToss(100)">RÁFAGA 100</button>
         </div>
 
+        <button id="btn-toggle" class="btn-theory-toggle" onclick="toggleTeoria()">
+            ¿POR QUÉ FALLA MI PREDICCIÓN?
+        </button>
+
         <div id="feedback" class="announcerText">¡Lanza!</div>
 
         <div class="history-label">HISTORIAL DE MESA</div>
         <div class="history" id="historyLog"></div>
     </div>
+
+    <section id="seccion-teoria" class="teoria-falacia" style="display: none;">
+        <div class="neon-line"></div>
+        <h2>¿Por qué tu predicción fallará a la larga?</h2>
+        
+        <div class="explicacion-grid">
+            <div class="card-teoria">
+                <h3>El Mito: "La falacia del jugador"</h3>
+                <p>Si han salido 5 Caras seguidas, el cerebro cree que "ya toca Cruz". Esto es la <strong>Falacia del Jugador</strong>.</p>
+                <div class="formula-simple">
+                    Probabilidad de Cara = 1 / 2 = 50% <br>
+                    Probabilidad de Cruz = 1 / 2 = 50%
+                </div>
+                <p>Cada lanzamiento es independiente. La moneda no recuerda el pasado.</p>
+            </div>
+
+            <div class="card-teoria">
+                <h3>La Ley de los Grandes Números</h3>
+                <p>El azar no "equilibra" los resultados pasados para quedar tablas; simplemente los diluye en miles de tiros nuevos.</p>
+                <div class="formula-simple">
+                    Efectividad = (Aciertos / Tiros Totales) * 100
+                </div>
+            </div>
+        </div>
+    </section>
 
     <script src="script.js"></script>
 </body>
