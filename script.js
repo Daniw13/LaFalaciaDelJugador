@@ -1,7 +1,7 @@
 const canvas = document.getElementById('coinCanvas');
 const ctx = canvas.getContext('2d');
 
-// Variables de estado
+// Variables
 let caraCount = 0;
 let cruzCount = 0;
 let userHits = 0;
@@ -73,7 +73,7 @@ function animateToss() {
         const result = Math.random() < 0.5 ? 'Cara' : 'Cruz';
         let angle = 0;
         const start = Date.now();
-        const duration = 400; // Duración del giro visual
+        const duration = 400;
 
         function step() {
             const elapsed = Date.now() - start;
@@ -82,10 +82,10 @@ function animateToss() {
                 drawCoin(angle % (Math.PI * 2) < Math.PI ? 'Cara' : 'Cruz', angle);
                 requestAnimationFrame(step);
             } else {
-                // Registrar resultado
+    
                 if (result === 'Cara') caraCount++; else cruzCount++;
                 
-                // Registrar acierto del usuario
+                
                 totalUserAttempts++;
                 if (result === prediction) userHits++;
                 
@@ -152,3 +152,17 @@ function toggleButtons(state) {
 }
 
 drawCoin('Cara');
+
+function toggleTeoria() {
+    const seccion = document.getElementById('seccion-teoria');
+    const boton = document.getElementById('btn-toggle'); 
+    
+    if (seccion.style.display === 'none' || seccion.style.display === '') {
+        seccion.style.display = 'block';
+        boton.innerText = 'OCULTAR ANÁLISIS';
+        seccion.scrollIntoView({ behavior: 'smooth' });
+    } else {
+        seccion.style.display = 'none';
+        boton.innerText = '¿POR QUÉ FALLA MI PREDICCIÓN?';
+    }
+}
