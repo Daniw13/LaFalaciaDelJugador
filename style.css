@@ -1,4 +1,4 @@
-/* Paleta: Rojo Casino (#800000), Oro (#ffd700), Verde Tapete (#076324) */
+
 body {
     background-color: #1a1a1a;
     background-image: radial-gradient(#2c3e50, #000);
@@ -12,14 +12,18 @@ body {
 }
 
 .casino-table {
-    background: #076324; /* Verde tapete */
-    border: 12px solid #5d4037; /* Marco de madera */
+    background: #076324;
+    border: 12px solid #5d4037;
     border-radius: 40px;
     padding: 30px;
     width: 90%;
     max-width: 800px;
     box-shadow: 0 0 50px rgba(0,0,0,0.8), inset 0 0 100px rgba(0,0,0,0.5);
     position: relative;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 header h1 {
@@ -146,4 +150,99 @@ button:disabled { background: #7f8c8d; box-shadow: none; opacity: 0.6; }
     font-size: 0.8rem;
     color: #aaa;
     text-transform: uppercase;
+}
+
+.teoria-falacia {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(20, 20, 20, 0.95);
+    border: 1px solid #d4af37;
+    border-radius: 15px;
+    color: #e0e0e0;
+    font-family: 'Segoe UI', sans-serif;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.teoria-falacia h2 {
+    color: #d4af37;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.explicacion-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.card-teoria {
+    background: #2a2a2a;
+    padding: 20px;
+    border-radius: 10px;
+    border-bottom: 3px solid #d4af37;
+}
+
+.card-teoria h3 {
+    color: #fff;
+    margin-top: 0;
+    font-size: 1.1rem;
+}
+
+.formula-simple {
+    background: #111;
+    color: #00ff00;
+    padding: 10px;
+    text-align: center;
+    font-family: monospace;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    margin: 15px 0;
+}
+
+.alerta-casino {
+    margin-top: 25px;
+    padding: 15px;
+    background: #4a0000;
+    border: 1px solid #ff0000;
+    color: #ffcccc;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .explicacion-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.btn-theory-toggle {
+    background: transparent;
+    color: #d4af37;
+    border: 1px solid #d4af37;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.3s;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+.btn-theory-toggle:hover {
+    background: #d4af37;
+    color: #000;
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+}
+
+#teoria-desplegable {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
 }
